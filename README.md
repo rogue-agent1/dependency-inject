@@ -1,9 +1,13 @@
-# Dependency Injection Container
+# Dependency Injection
 
-Dependency Injection Container — zero-dependency Python implementation.
+Dependency Injection — zero-dependency, single-file Python CLI.
 
 ## Usage
 
 ```bash
-python3 dependency_inject.py
+python3 dependency_inject.py --help
 ```
+
+## License
+
+MIT
